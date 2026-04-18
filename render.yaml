@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: vascuscan-backend
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: ALLOWED_ORIGINS
+        value: "*" # Update this to your Vercel URL after frontend deployment
+      - key: PYTHON_VERSION
+        value: 3.10.0
+    rootDir: backend

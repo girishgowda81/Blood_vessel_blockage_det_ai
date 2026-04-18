@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# SQLite
+*.db
+*.db-journal
+
+# Project specific
+backend/reports/*.pdf
+frontend/node_modules/
+frontend/dist/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
